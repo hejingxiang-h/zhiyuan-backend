@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+
+# WorkBuddy
+.workbuddy/
+
+# One-time fix scripts
+fix_emoji.py
+fix_all_emoji.py
+
+# Test scripts
+test_*.py
+test_server.log
+
+# Old/legacy versions
+app_v2.py
+app_sqlite.py
+
+# Backup files
+*.bak
+
+# Outdated module versions
+*_v2.py
+
+# Data PDFs (binary, large)
+data/*.pdf

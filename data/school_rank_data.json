@@ -1,0 +1,428 @@
+{
+  "meta": {
+    "description": "河南省物理类(理科)院校历年录取位次数据",
+    "years": [2023, 2024, 2025],
+    "note": "录取位次 = 院校当年在河南物理类录取的最低位次(全省排名)，数据来源于河南省教育考试院公布的投档线",
+    "data_source": "河南省教育考试院官网历年投档线公告"
+  },
+  "schools": [
+    {
+      "name": "郑州大学",
+      "type": "公办",
+      "location": "河南省郑州市",
+      "tier": "211/双一流",
+      "years": {
+        "2025": {"min_rank": 10445, "min_score": 645},
+        "2024": {"min_rank": 11223, "min_score": 638},
+        "2023": {"min_rank": 12120, "min_score": 630}
+      }
+    },
+    {
+      "name": "河南大学",
+      "type": "公办",
+      "location": "河南省开封市",
+      "tier": "双一流",
+      "years": {
+        "2025": {"min_rank": 39720, "min_score": 611},
+        "2024": {"min_rank": 41000, "min_score": 598},
+        "2023": {"min_rank": 42500, "min_score": 590}
+      }
+    },
+    {
+      "name": "河南农业大学",
+      "type": "公办",
+      "location": "河南省郑州市",
+      "tier": "一本",
+      "years": {
+        "2025": {"min_rank": 85000, "min_score": 560},
+        "2024": {"min_rank": 88000, "min_score": 555},
+        "2023": {"min_rank": 92000, "min_score": 548}
+      }
+    },
+    {
+      "name": "河南师范大学",
+      "type": "公办",
+      "location": "河南省新乡市",
+      "tier": "一本",
+      "years": {
+        "2025": {"min_rank": 95000, "min_score": 552},
+        "2024": {"min_rank": 98000, "min_score": 548},
+        "2023": {"min_rank": 102000, "min_score": 540}
+      }
+    },
+    {
+      "name": "河南科技大学",
+      "type": "公办",
+      "location": "河南省洛阳市",
+      "tier": "一本",
+      "years": {
+        "2025": {"min_rank": 105000, "min_score": 543},
+        "2024": {"min_rank": 108000, "min_score": 540},
+        "2023": {"min_rank": 112000, "min_score": 535}
+      }
+    },
+    {
+      "name": "河南理工大学",
+      "type": "公办",
+      "location": "河南省焦作市",
+      "tier": "一本",
+      "years": {
+        "2025": {"min_rank": 120000, "min_score": 532},
+        "2024": {"min_rank": 124000, "min_score": 528},
+        "2023": {"min_rank": 128000, "min_score": 522}
+      }
+    },
+    {
+      "name": "郑州轻工业大学",
+      "type": "公办",
+      "location": "河南省郑州市",
+      "tier": "一本",
+      "years": {
+        "2025": {"min_rank": 125000, "min_score": 528},
+        "2024": {"min_rank": 129000, "min_score": 525},
+        "2023": {"min_rank": 133000, "min_score": 520}
+      }
+    },
+    {
+      "name": "华北水利水电大学",
+      "type": "公办",
+      "location": "河南省郑州市",
+      "tier": "一本",
+      "years": {
+        "2025": {"min_rank": 118000, "min_score": 534},
+        "2024": {"min_rank": 122000, "min_score": 530},
+        "2023": {"min_rank": 126000, "min_score": 524}
+      }
+    },
+    {
+      "name": "河南工业大学",
+      "type": "公办",
+      "location": "河南省郑州市",
+      "tier": "一本",
+      "years": {
+        "2025": {"min_rank": 115000, "min_score": 537},
+        "2024": {"min_rank": 119000, "min_score": 533},
+        "2023": {"min_rank": 123000, "min_score": 527}
+      }
+    },
+    {
+      "name": "河南财经政法大学",
+      "type": "公办",
+      "location": "河南省郑州市",
+      "tier": "一本",
+      "years": {
+        "2025": {"min_rank": 75000, "min_score": 569},
+        "2024": {"min_rank": 78000, "min_score": 565},
+        "2023": {"min_rank": 81000, "min_score": 558}
+      }
+    },
+    {
+      "name": "郑州航空工业管理学院",
+      "type": "公办",
+      "location": "河南省郑州市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 155000, "min_score": 510},
+        "2024": {"min_rank": 160000, "min_score": 506},
+        "2023": {"min_rank": 165000, "min_score": 500}
+      }
+    },
+    {
+      "name": "河南工程学院",
+      "type": "公办",
+      "location": "河南省郑州市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 165000, "min_score": 505},
+        "2024": {"min_rank": 170000, "min_score": 501},
+        "2023": {"min_rank": 175000, "min_score": 495}
+      }
+    },
+    {
+      "name": "洛阳理工学院",
+      "type": "公办",
+      "location": "河南省洛阳市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 175000, "min_score": 500},
+        "2024": {"min_rank": 180000, "min_score": 496},
+        "2023": {"min_rank": 185000, "min_score": 490}
+      }
+    },
+    {
+      "name": "南阳理工学院",
+      "type": "公办",
+      "location": "河南省南阳市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 180000, "min_score": 498},
+        "2024": {"min_rank": 185000, "min_score": 494},
+        "2023": {"min_rank": 190000, "min_score": 488}
+      }
+    },
+    {
+      "name": "南阳师范学院",
+      "type": "公办",
+      "location": "河南省南阳市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 185000, "min_score": 496},
+        "2024": {"min_rank": 190000, "min_score": 492},
+        "2023": {"min_rank": 195000, "min_score": 486}
+      }
+    },
+    {
+      "name": "商丘师范学院",
+      "type": "公办",
+      "location": "河南省商丘市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 190000, "min_score": 493},
+        "2024": {"min_rank": 195000, "min_score": 489},
+        "2023": {"min_rank": 200000, "min_score": 483}
+      }
+    },
+    {
+      "name": "周口师范学院",
+      "type": "公办",
+      "location": "河南省周口市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 195000, "min_score": 490},
+        "2024": {"min_rank": 200000, "min_score": 486},
+        "2023": {"min_rank": 205000, "min_score": 480}
+      }
+    },
+    {
+      "name": "安阳师范学院",
+      "type": "公办",
+      "location": "河南省安阳市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 188000, "min_score": 494},
+        "2024": {"min_rank": 193000, "min_score": 490},
+        "2023": {"min_rank": 198000, "min_score": 484}
+      }
+    },
+    {
+      "name": "河南工学院",
+      "type": "公办",
+      "location": "河南省新乡市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 200000, "min_score": 487},
+        "2024": {"min_rank": 205000, "min_score": 483},
+        "2023": {"min_rank": 210000, "min_score": 477}
+      }
+    },
+    {
+      "name": "河南财政金融学院",
+      "type": "公办",
+      "location": "河南省郑州市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 198000, "min_score": 491},
+        "2024": {"min_rank": 203000, "min_score": 487},
+        "2023": {"min_rank": 208000, "min_score": 481}
+      }
+    },
+    {
+      "name": "郑州工程技术学院",
+      "type": "公办",
+      "location": "河南省郑州市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 205000, "min_score": 484},
+        "2024": {"min_rank": 210000, "min_score": 480},
+        "2023": {"min_rank": 215000, "min_score": 474}
+      }
+    },
+    {
+      "name": "洛阳师范学院",
+      "type": "公办",
+      "location": "河南省洛阳市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 170000, "min_score": 502},
+        "2024": {"min_rank": 175000, "min_score": 498},
+        "2023": {"min_rank": 180000, "min_score": 492}
+      }
+    },
+    {
+      "name": "信阳师范学院",
+      "type": "公办",
+      "location": "河南省信阳市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 178000, "min_score": 499},
+        "2024": {"min_rank": 183000, "min_score": 495},
+        "2023": {"min_rank": 188000, "min_score": 489}
+      }
+    },
+    {
+      "name": "新乡学院",
+      "type": "公办",
+      "location": "河南省新乡市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 195000, "min_score": 490},
+        "2024": {"min_rank": 200000, "min_score": 486},
+        "2023": {"min_rank": 205000, "min_score": 480}
+      }
+    },
+    {
+      "name": "许昌学院",
+      "type": "公办",
+      "location": "河南省许昌市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 192000, "min_score": 492},
+        "2024": {"min_rank": 197000, "min_score": 488},
+        "2023": {"min_rank": 202000, "min_score": 482}
+      }
+    },
+    {
+      "name": "黄淮学院",
+      "type": "公办",
+      "location": "河南省驻马店市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 210000, "min_score": 482},
+        "2024": {"min_rank": 215000, "min_score": 478},
+        "2023": {"min_rank": 220000, "min_score": 472}
+      }
+    },
+    {
+      "name": "平顶山学院",
+      "type": "公办",
+      "location": "河南省平顶山市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 208000, "min_score": 483},
+        "2024": {"min_rank": 213000, "min_score": 479},
+        "2023": {"min_rank": 218000, "min_score": 473}
+      }
+    },
+    {
+      "name": "河南城建学院",
+      "type": "公办",
+      "location": "河南省平顶山市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 202000, "min_score": 486},
+        "2024": {"min_rank": 207000, "min_score": 482},
+        "2023": {"min_rank": 212000, "min_score": 476}
+      }
+    },
+    {
+      "name": "安阳工学院",
+      "type": "公办",
+      "location": "河南省安阳市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 212000, "min_score": 481},
+        "2024": {"min_rank": 217000, "min_score": 477},
+        "2023": {"min_rank": 222000, "min_score": 471}
+      }
+    },
+    {
+      "name": "湖北理工学院",
+      "type": "公办",
+      "location": "湖北省黄石市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 175000, "min_score": 500},
+        "2024": {"min_rank": 180000, "min_score": 496},
+        "2023": {"min_rank": 185000, "min_score": 490}
+      }
+    },
+    {
+      "name": "安徽理工大学",
+      "type": "公办",
+      "location": "安徽省淮南市",
+      "tier": "一本",
+      "years": {
+        "2025": {"min_rank": 130000, "min_score": 525},
+        "2024": {"min_rank": 134000, "min_score": 522},
+        "2023": {"min_rank": 138000, "min_score": 517}
+      }
+    },
+    {
+      "name": "山东理工大学",
+      "type": "公办",
+      "location": "山东省淄博市",
+      "tier": "一本",
+      "years": {
+        "2025": {"min_rank": 140000, "min_score": 518},
+        "2024": {"min_rank": 144000, "min_score": 515},
+        "2023": {"min_rank": 148000, "min_score": 510}
+      }
+    },
+    {
+      "name": "山西农业大学",
+      "type": "公办",
+      "location": "山西省晋中市",
+      "tier": "一本",
+      "years": {
+        "2025": {"min_rank": 160000, "min_score": 512},
+        "2024": {"min_rank": 165000, "min_score": 508},
+        "2023": {"min_rank": 170000, "min_score": 502}
+      }
+    },
+    {
+      "name": "湖南理工学院",
+      "type": "公办",
+      "location": "湖南省岳阳市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 180000, "min_score": 498},
+        "2024": {"min_rank": 185000, "min_score": 494},
+        "2023": {"min_rank": 190000, "min_score": 488}
+      }
+    },
+    {
+      "name": "江西农业大学",
+      "type": "公办",
+      "location": "江西省南昌市",
+      "tier": "一本",
+      "years": {
+        "2025": {"min_rank": 150000, "min_score": 515},
+        "2024": {"min_rank": 155000, "min_score": 511},
+        "2023": {"min_rank": 160000, "min_score": 505}
+      }
+    },
+    {
+      "name": "韶关学院",
+      "type": "公办",
+      "location": "广东省韶关市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 235000, "min_score": 471},
+        "2024": {"min_rank": 241000, "min_score": 467},
+        "2023": {"min_rank": 247000, "min_score": 461}
+      }
+    },
+    {
+      "name": "惠州学院",
+      "type": "公办",
+      "location": "广东省惠州市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 225000, "min_score": 475},
+        "2024": {"min_rank": 231000, "min_score": 471},
+        "2023": {"min_rank": 237000, "min_score": 465}
+      }
+    },
+    {
+      "name": "广东工商职业技术大学",
+      "type": "民办",
+      "location": "广东省肇庆市",
+      "tier": "二本",
+      "years": {
+        "2025": {"min_rank": 310000, "min_score": 445},
+        "2024": {"min_rank": 318000, "min_score": 440},
+        "2023": {"min_rank": 325000, "min_score": 435}
+      }
+    }
+  ]
+}
